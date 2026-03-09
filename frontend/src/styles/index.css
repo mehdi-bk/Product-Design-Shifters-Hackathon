@@ -1,0 +1,38 @@
+@import './fonts.css';
+@import './tailwind.css';
+@import './theme.css';
+
+/* Base styles */
+body, html, #root {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  background: #0a0a0a;
+}
+
+/* Leaflet Map Styles */
+.leaflet-container {
+  background: #1a1a1a;
+  filter: grayscale(50%);
+}
+
+.leaflet-tile {
+  filter: brightness(0.8) contrast(1.2);
+}
+
+.leaflet-popup-content-wrapper {
+  background-color: #262626;
+  border-radius: 4px;
+  border: 1px solid #404040;
+  color: #e5e5e5;
+}
+
+.leaflet-popup-tip {
+  background-color: #262626;
+}
+
+.leaflet-control-attribution {
+  background-color: rgba(26, 26, 26, 0.7);
+  color: #a3a3a3;
+}

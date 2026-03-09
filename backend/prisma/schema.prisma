@@ -1,0 +1,25 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model City {
+  code               String   @id
+  name               String?
+  region             String?
+  departement        String?
+  population         Int      @default(0)
+  latitude           Float?
+  longitude          Float?
+  bikeStations       Int
+}
+
+
+model DbUpdate {
+  id        Int      @id @default(autoincrement())
+  createdAt DateTime @default(now())
+}
